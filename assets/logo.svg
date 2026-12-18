@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1456">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a5b4fc"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+<radialGradient id="s" cx="0.5" cy="0.42" r="0.55"><stop offset="0" stop-color="#312e81"/><stop offset="1" stop-color="#0a0920"/></radialGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#0a0920"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<circle cx="120" cy="104" r="72" fill="url(#s)" stroke="#a5b4fc" stroke-width="3"/>
+<circle cx="120" cy="104" r="52" fill="none" stroke="#818cf8" stroke-width="2" opacity="0.8"/>
+<circle cx="120" cy="104" r="34" fill="none" stroke="#a5b4fc" stroke-width="2" opacity="0.65"/>
+<circle cx="120" cy="104" r="17" fill="none" stroke="#c7d2fe" stroke-width="2" opacity="0.55"/>
+<circle cx="120" cy="104" r="7" fill="#facc15"/>
+<circle cx="172" cy="62" r="6" fill="#ffffff" stroke="#a5b4fc" stroke-width="3"/>
+<circle cx="66" cy="66" r="2.5" fill="#e0e7ff"/><circle cx="184" cy="128" r="2.5" fill="#e0e7ff"/>
+<circle cx="88" cy="152" r="2.5" fill="#e0e7ff"/><circle cx="150" cy="160" r="2" fill="#c7d2fe"/>
+<text x="120" y="212" text-anchor="middle" font-family="monospace" font-size="29" font-weight="700" fill="#eef0ff">ARA 1456</text>
+</svg>
